@@ -1,0 +1,20 @@
+.ocn-callback {
+  margin-block: 1rem;
+  padding: clamp(1rem, 2.5vw, 2rem);
+  border: 1px solid var(--bs-border-color, #8999ad60);
+  border-radius: 1rem;
+  background: var(--bs-body-bg, transparent);
+  overflow-wrap: anywhere;
+}
+.ocn-callback h2 { font-size: 1.35rem; margin-block: 0 1rem; }
+.ocn-callback-line { display: flex; gap: .6rem; flex-wrap: wrap; }
+.ocn-callback-line input { flex: 1 1 12rem; min-width: 0; }
+.ocn-callback-line button { flex: 1 1 auto; }
+.ocn-callback-terms { display: flex; align-items: baseline; gap: .5rem; margin-top: .8rem; font-size: .9rem; }
+.ocn-callback-terms label { cursor: pointer; }
+.ocn-callback-terms input { flex: none; }
+.ocn-callback form[hidden], .ocn-callback [role=status]:empty { display: none; }
+.ocn-callback [role=status] { margin: .75rem 0 0; }
+.ocn-callback .invalid-feedback:not(:empty) { display: block; }
+.ocn-callback [role=status].is-invalid,
+.ocn-callback .invalid-feedback { color: var(--bs-danger-text-emphasis, #c73240); }

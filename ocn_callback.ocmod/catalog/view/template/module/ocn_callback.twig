@@ -1,0 +1,23 @@
+<section class="ocn-callback" aria-labelledby="ocn-callback-title">
+  <h2 id="ocn-callback-title">{{ ocn_callback_text_callback }}</h2>
+  <form action="{{ send }}" method="post" data-ocn-callback data-bs-validate data-error="{{ ocn_callback_error_callback|e }}">
+    <input type="hidden" name="token" value="{{ token }}"/>
+    <input type="hidden" name="digest" value="{{ digest }}"/>
+    <input type="text" name="website" hidden tabindex="-1" autocomplete="off"/>
+    <label for="input-ocn-callback-phone" class="form-label">{{ ocn_callback_text_callback_phone }}</label>
+    <div class="ocn-callback-line">
+      <input id="input-ocn-callback-phone" type="tel" name="telephone" class="form-control" autocomplete="tel" inputmode="tel" maxlength="32" required aria-describedby="error-ocn-callback-phone"/>
+      <button class="btn btn-primary btn-solid theme-primary" type="submit">{{ ocn_callback_text_callback_send }}</button>
+    </div>
+    <div id="error-ocn-callback-phone" class="invalid-feedback" role="alert"></div>
+    <div class="ocn-callback-terms">
+      <input id="input-ocn-callback-agree" type="checkbox" name="agree" value="1" required aria-describedby="error-ocn-callback-agree"/>
+      <div>
+        <label for="input-ocn-callback-agree">{{ ocn_callback_text_callback_agree }}</label>
+        <a href="{{ terms }}" target="_blank" rel="noopener noreferrer">{{ ocn_callback_text_callback_terms }}</a>
+      </div>
+    </div>
+    <div id="error-ocn-callback-agree" class="invalid-feedback" role="alert"></div>
+  </form>
+  <p role="status" tabindex="-1" data-ocn-callback-result></p>
+</section>

@@ -1,0 +1,23 @@
+<?php
+$_['heading_title'] = 'OCN: Callback requests';
+$_['text_ocn_menu'] = 'Callback requests';
+$_['button_back'] = 'Back';
+$_['button_save'] = 'Save';
+$_['tab_general'] = 'Settings';
+$_['tab_version'] = 'Version';
+$_['entry_status'] = 'Enable module';
+$_['text_success'] = 'Settings saved.';
+$_['error_permission'] = 'Permission denied.';
+$_['text_help'] = 'Select a published phone data consent article. Requests appear below settings for administrators with modify permission only.';
+$_['text_limits'] = 'Add the module under Design → Layouts. Only the default store is supported. Uninstalling keeps requests in the database.';
+$_['entry_article'] = 'Phone consent article';
+$_['text_requests'] = 'Callback requests';
+$_['text_telephone'] = 'Phone';
+$_['text_date'] = 'Date';
+$_['text_status'] = 'Status';
+$_['text_done'] = 'Handled';
+$_['button_handle'] = 'Mark handled';
+$_['text_previous'] = 'Previous';
+$_['text_next'] = 'Next';
+$_['text_no_results'] = 'No requests yet.';
+$_['error_rule'] = 'Select an enabled consent article.';

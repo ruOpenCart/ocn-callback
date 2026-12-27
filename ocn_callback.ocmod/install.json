@@ -1,0 +1,26 @@
+{
+  "name": "OCN: Callback requests",
+  "description": "Обратный звонок",
+  "code": "ocn_callback",
+  "version": "1.0.0-beta.1",
+  "author": "OCN",
+  "link": "https://github.com/ruOpenCart/ocn-callback",
+  "compatibility": {
+    "opencart_min": "4.1.0.4",
+    "opencart_tested": [
+      "4.1.0.4"
+    ],
+    "php_min": "8.1"
+  },
+  "ocn": {
+    "notice": {
+      "ru-ru": "Заявки содержат телефоны покупателей. Ограничьте доступ к ним и проверьте текст согласия.",
+      "en-gb": "Requests contain customer phone numbers. Restrict access and review the consent text."
+    },
+    "menu": {
+      "route": "extension/ocn_callback/module/ocn_callback",
+      "icon": "fa-solid fa-phone",
+      "sort_order": 76
+    }
+  }
+}
